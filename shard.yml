@@ -1,0 +1,10 @@
+name: ara3856
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Visual Day Planner — planner of visual routines adaptations with steps, estimated costs and priorities (ARA 3856, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3856:
+    main: src/main.cr
