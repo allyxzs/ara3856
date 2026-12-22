@@ -1,0 +1,33 @@
+{
+ "n": 3856,
+ "name": "Visual Day Planner",
+ "function": "planner of visual routines adaptations with steps, estimated costs and priorities",
+ "palette": "#93c5fd",
+ "layout": "rail",
+ "port": 38560,
+ "defaults": [
+  22.0,
+  5.0,
+  75.0,
+  6.0
+ ],
+ "result": [
+  1650.0,
+  4.4,
+  27.27,
+  35.0
+ ],
+ "inputs": [
+  "Adaptation steps planned",
+  "Weeks available",
+  "Estimated cost per step",
+  "Priority steps first"
+ ],
+ "outputs": [
+  "Total estimated cost",
+  "Steps per week",
+  "Priority share (%)",
+  "Days in the plan"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M8 100 L46 34 L68 70 L84 46 L112 100Z\" fill=\"#93c5fd\"/><circle cx=\"92\" cy=\"24\" r=\"11\" fill=\"#93c5fd\" opacity=\".7\"/></svg>"
+}
